@@ -2,11 +2,11 @@
   "season": "2026",
   "week": 12,
   "season_type": "regular",
-  "run_at_et": "2026-11-28T20:08-05:00",
+  "run_at_et": "2026-11-29T17:03-05:00",
   "user": "0xAshar",
   "alert": false,
   "red": false,
-  "changed": true,
+  "changed": false,
   "signature": [],
   "alerts": [],
   "bye_teams": []
