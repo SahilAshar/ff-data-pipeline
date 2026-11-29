@@ -2,72 +2,12 @@
   "season": "2026",
   "week": 12,
   "season_type": "regular",
-  "run_at_et": "2026-11-27T03:57-05:00",
+  "run_at_et": "2026-11-28T20:08-05:00",
   "user": "0xAshar",
-  "alert": true,
+  "alert": false,
   "red": false,
-  "changed": false,
-  "signature": [
-    "RB:12490:YELLOW",
-    "RB:3198:YELLOW",
-    "WR:12526:YELLOW",
-    "WR:9488:YELLOW"
-  ],
-  "alerts": [
-    {
-      "slot": "RB",
-      "player_id": "3198",
-      "player": "Derrick Henry (RB, BAL)",
-      "level": "YELLOW",
-      "reason": "Questionable \u2014 Concussion",
-      "alternatives": [
-        {
-          "player": "Braelon Allen (RB, NYJ)",
-          "pts": 8.2,
-          "flag": ""
-        },
-        {
-          "player": "Rico Dowdle (RB, PIT)",
-          "pts": 6.8,
-          "flag": ""
-        }
-      ]
-    },
-    {
-      "slot": "RB",
-      "player_id": "12490",
-      "player": "Bhayshul Tuten (RB, JAX)",
-      "level": "YELLOW",
-      "reason": "Questionable \u2014 Undisclosed",
-      "alternatives": [
-        {
-          "player": "Braelon Allen (RB, NYJ)",
-          "pts": 8.2,
-          "flag": ""
-        },
-        {
-          "player": "Rico Dowdle (RB, PIT)",
-          "pts": 6.8,
-          "flag": ""
-        }
-      ]
-    },
-    {
-      "slot": "WR",
-      "player_id": "9488",
-      "player": "Jaxon Smith-Njigba (WR, SEA)",
-      "level": "YELLOW",
-      "reason": "Questionable \u2014 Ankle",
-      "alternatives": []
-    },
-    {
-      "slot": "WR",
-      "player_id": "12526",
-      "player": "Tetairoa McMillan (WR, CAR)",
-      "level": "YELLOW",
-      "reason": "Questionable \u2014 Foot",
-      "alternatives": []
-    }
-  ],
+  "changed": true,
+  "signature": [],
+  "alerts": [],
   "bye_teams": []
 }
