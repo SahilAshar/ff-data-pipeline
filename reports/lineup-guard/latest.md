@@ -1,6 +1,6 @@
 # Lineup guard — 0xAshar — 2026 week 12
 
-Run Sun 2026-11-29 05:47 PM ET · season_type=regular · byes this week: none/unknown
+Run Sun 2026-11-29 08:30 PM ET · season_type=regular · byes this week: none/unknown
 
 ## Starters
 
@@ -24,7 +24,7 @@ Run Sun 2026-11-29 05:47 PM ET · season_type=regular · byes this week: none/un
 | Player | Proj | Status |
 |---|--:|---|
 | Kirk Cousins (QB, MIN) | 17.6 | 🟢  |
-| Harold Fannin Jr. (TE, CLE) | 8.8 | 🟢  |
+| Harold Fannin Jr. (TE, CLE) | 8.7 | 🟢  |
 | CIN DEF (DEF, CIN) | 8.2 | 🟢  |
 | Rico Dowdle (RB, PIT) | 7.0 | 🟢  |
 | Bhayshul Tuten (RB, JAX) | 0.0 | 🔴 Out — Ankle |
@@ -32,5 +32,5 @@ Run Sun 2026-11-29 05:47 PM ET · season_type=regular · byes this week: none/un
 
 ## Projection swaps (info only, ≥ 2.0 pt edge)
 
-- FLEX: Harold Fannin Jr. (TE, CLE) (8.8) over Josh Downs (WR, KC) (5.4) — +3.4
+- FLEX: Harold Fannin Jr. (TE, CLE) (8.7) over Josh Downs (WR, KC) (5.4) — +3.4
 
