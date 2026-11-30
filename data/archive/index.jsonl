@@ -72,3 +72,4 @@
 {"run_id": "20261127T033607Z", "season": "2026", "week": 12, "season_type": "regular", "started_at": "2026-11-27T03:36:07.913867+00:00", "ok": 10, "written": 10, "failed": 0, "failed_sources": []}
 {"run_id": "20261129T025657Z", "season": "2026", "week": 12, "season_type": "regular", "started_at": "2026-11-29T02:56:57.561282+00:00", "ok": 10, "written": 9, "failed": 0, "failed_sources": []}
 {"run_id": "20261129T202222Z", "season": "2026", "week": 12, "season_type": "regular", "started_at": "2026-11-29T20:22:22.399219+00:00", "ok": 10, "written": 10, "failed": 0, "failed_sources": []}
+{"run_id": "20261130T011425Z", "season": "2026", "week": 12, "season_type": "regular", "started_at": "2026-11-30T01:14:25.891617+00:00", "ok": 10, "written": 9, "failed": 0, "failed_sources": []}
