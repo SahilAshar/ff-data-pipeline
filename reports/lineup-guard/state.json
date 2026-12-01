@@ -1,13 +1,50 @@
 {
   "season": "2026",
-  "week": 12,
+  "week": 13,
   "season_type": "regular",
-  "run_at_et": "2026-11-29T21:08-05:00",
+  "run_at_et": "2026-12-01T07:07-05:00",
   "user": "0xAshar",
-  "alert": false,
-  "red": false,
-  "changed": false,
-  "signature": [],
-  "alerts": [],
-  "bye_teams": []
+  "alert": true,
+  "red": true,
+  "changed": true,
+  "signature": [
+    "RB:11576:RED",
+    "RB:3198:RED"
+  ],
+  "alerts": [
+    {
+      "slot": "RB",
+      "player_id": "3198",
+      "player": "Derrick Henry (RB, BAL)",
+      "level": "RED",
+      "reason": "BYE (week 13)",
+      "alternatives": [
+        {
+          "player": "Rico Dowdle (RB, PIT)",
+          "pts": 8.1,
+          "flag": ""
+        }
+      ]
+    },
+    {
+      "slot": "RB",
+      "player_id": "11576",
+      "player": "Braelon Allen (RB, NYJ)",
+      "level": "RED",
+      "reason": "BYE (week 13)",
+      "alternatives": [
+        {
+          "player": "Rico Dowdle (RB, PIT)",
+          "pts": 8.1,
+          "flag": ""
+        }
+      ]
+    }
+  ],
+  "bye_teams": [
+    "BAL",
+    "IND",
+    "LV",
+    "NYJ"
+  ]
 }
