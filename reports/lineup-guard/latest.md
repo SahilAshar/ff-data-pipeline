@@ -1,18 +1,18 @@
 # Lineup guard — 0xAshar — 2026 week 13
 
-Run Tue 2026-12-01 07:07 AM ET · season_type=regular · byes this week: BAL, IND, LV, NYJ
+Run Tue 2026-12-01 11:34 AM ET · season_type=regular · byes this week: BAL, IND, LV, NYJ
 
 ## Starters
 
 | Slot | Starter | Proj | Opp | Status |
 |---|---|--:|---|---|
-| QB | Josh Allen (QB, BUF) | 21.8 | NE | 🟢  |
+| QB | Josh Allen (QB, BUF) | 21.9 | NE | 🟢  |
 | RB | Derrick Henry (RB, BAL) | 0.0 | — | 🔴 BYE (week 13) |
 | RB | Braelon Allen (RB, NYJ) | 0.0 | — | 🔴 BYE (week 13) |
 | WR | Jaxon Smith-Njigba (WR, SEA) | 25.3 | DAL | 🟢  |
 | WR | Tetairoa McMillan (WR, CAR) | 10.9 | MIN | 🟢  |
 | TE | T.J. Hockenson (TE, MIN) | 8.4 | CAR | 🟢  |
-| FLEX | DJ Moore (WR, BUF) | 10.7 | NE | 🟢  |
+| FLEX | DJ Moore (WR, BUF) | 10.9 | NE | 🟢  |
 | FLEX | Josh Downs (WR, KC) | 6.6 | LAR | 🟢  |
 | K | Cairo Santos (K, CHI) | 7.8 | JAX | 🟢  |
 | DEF | MIN DEF (DEF, MIN) | 8.8 | CAR | 🟢  |

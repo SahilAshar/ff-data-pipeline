@@ -2,11 +2,11 @@
   "season": "2026",
   "week": 13,
   "season_type": "regular",
-  "run_at_et": "2026-12-01T07:07-05:00",
+  "run_at_et": "2026-12-01T11:34-05:00",
   "user": "0xAshar",
   "alert": true,
   "red": true,
-  "changed": true,
+  "changed": false,
   "signature": [
     "RB:11576:RED",
     "RB:3198:RED"
