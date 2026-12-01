@@ -74,3 +74,4 @@
 {"run_id": "20261129T202222Z", "season": "2026", "week": 12, "season_type": "regular", "started_at": "2026-11-29T20:22:22.399219+00:00", "ok": 10, "written": 10, "failed": 0, "failed_sources": []}
 {"run_id": "20261130T011425Z", "season": "2026", "week": 12, "season_type": "regular", "started_at": "2026-11-30T01:14:25.891617+00:00", "ok": 10, "written": 9, "failed": 0, "failed_sources": []}
 {"run_id": "20261130T040653Z", "season": "2026", "week": 12, "season_type": "regular", "started_at": "2026-11-30T04:06:53.447647+00:00", "ok": 10, "written": 7, "failed": 0, "failed_sources": []}
+{"run_id": "20261201T094959Z", "season": "2026", "week": 12, "season_type": "regular", "started_at": "2026-12-01T09:49:59.077431+00:00", "ok": 5, "written": 5, "failed": 5, "failed_sources": ["fantasypros_ecr_flex", "fantasypros_ecr_qb", "fantasypros_ecr_k", "fantasypros_ecr_dst", "nflverse_injuries"]}
