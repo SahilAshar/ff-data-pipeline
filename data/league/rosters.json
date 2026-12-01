@@ -187,7 +187,7 @@
       "p_nick_12530": "The Black Annoying Orange",
       "p_nick_4663": "Hurt Unc",
       "p_nick_5927": "Chopped unc",
-      "p_nick_7594": "Haliban Look-Alike",
+      "p_nick_7594": "Cussin Hubbard",
       "p_nick_8112": "P. Drizzy",
       "p_nick_8259": "GOAT",
       "p_nick_9509": "Shit program representative",
@@ -279,6 +279,7 @@
       "12534",
       "13301",
       "13337",
+      "2505",
       "5872",
       "5892",
       "7042",
@@ -287,7 +288,9 @@
       "9758",
       "DEN"
     ],
-    "reserve": null,
+    "reserve": [
+      "11604"
+    ],
     "roster_id": 5,
     "settings": {
       "fpts": 1224,
@@ -309,7 +312,7 @@
       "13337",
       "10229",
       "11620",
-      "11604",
+      "2505",
       "7564",
       "10219",
       "7042",
