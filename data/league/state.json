@@ -1,12 +1,12 @@
 {
-  "week": 12,
-  "season_type": "regular",
+  "week": 13,
+  "leg": 13,
   "season": "2026",
-  "leg": 12,
+  "season_type": "regular",
   "league_season": "2026",
   "previous_season": "2025",
   "season_start_date": "2026-09-09",
-  "display_week": 12,
-  "league_create_season": "2026",
+  "display_week": 13,
+  "league_create_season": "2027",
   "season_has_scores": true
 }
