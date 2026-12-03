@@ -10,9 +10,9 @@ assumes.
 ## Latest ADP Movement
 
 <!-- ADP:START -->
-Latest report: [reports/2026-11-25.md](reports/2026-11-25.md)
+Latest report: [reports/2026-12-03.md](reports/2026-12-03.md)
 
-![latest ADP chart](charts/positional-adp-2026-11-25.png)
+![latest ADP chart](charts/positional-adp-2026-12-03.png)
 <!-- ADP:END -->
 
 ## Setup
