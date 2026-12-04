@@ -1,6 +1,6 @@
 # Lineup guard — 0xAshar — 2026 week 13
 
-Run Fri 2026-12-04 06:38 AM ET · season_type=regular · byes this week: BAL, IND, LV, NYJ
+Run Fri 2026-12-04 08:28 AM ET · season_type=regular · byes this week: BAL, IND, LV, NYJ
 
 ## Starters
 
