@@ -2,43 +2,22 @@
   "season": "2026",
   "week": 13,
   "season_type": "regular",
-  "run_at_et": "2026-12-01T11:34-05:00",
+  "run_at_et": "2026-12-04T06:38-05:00",
   "user": "0xAshar",
   "alert": true,
-  "red": true,
-  "changed": false,
+  "red": false,
+  "changed": true,
   "signature": [
-    "RB:11576:RED",
-    "RB:3198:RED"
+    "RB:12490:YELLOW"
   ],
   "alerts": [
     {
       "slot": "RB",
-      "player_id": "3198",
-      "player": "Derrick Henry (RB, BAL)",
-      "level": "RED",
-      "reason": "BYE (week 13)",
-      "alternatives": [
-        {
-          "player": "Rico Dowdle (RB, PIT)",
-          "pts": 8.1,
-          "flag": ""
-        }
-      ]
-    },
-    {
-      "slot": "RB",
-      "player_id": "11576",
-      "player": "Braelon Allen (RB, NYJ)",
-      "level": "RED",
-      "reason": "BYE (week 13)",
-      "alternatives": [
-        {
-          "player": "Rico Dowdle (RB, PIT)",
-          "pts": 8.1,
-          "flag": ""
-        }
-      ]
+      "player_id": "12490",
+      "player": "Bhayshul Tuten (RB, JAX)",
+      "level": "YELLOW",
+      "reason": "Questionable \u2014 Ankle",
+      "alternatives": []
     }
   ],
   "bye_teams": [
