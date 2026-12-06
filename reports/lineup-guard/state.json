@@ -2,24 +2,13 @@
   "season": "2026",
   "week": 13,
   "season_type": "regular",
-  "run_at_et": "2026-12-04T08:28-05:00",
+  "run_at_et": "2026-12-05T20:34-05:00",
   "user": "0xAshar",
-  "alert": true,
+  "alert": false,
   "red": false,
-  "changed": false,
-  "signature": [
-    "RB:12490:YELLOW"
-  ],
-  "alerts": [
-    {
-      "slot": "RB",
-      "player_id": "12490",
-      "player": "Bhayshul Tuten (RB, JAX)",
-      "level": "YELLOW",
-      "reason": "Questionable \u2014 Ankle",
-      "alternatives": []
-    }
-  ],
+  "changed": true,
+  "signature": [],
+  "alerts": [],
   "bye_teams": [
     "BAL",
     "IND",
