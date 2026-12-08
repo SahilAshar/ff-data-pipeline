@@ -1,18 +1,38 @@
 {
   "season": "2026",
-  "week": 13,
+  "week": 14,
   "season_type": "regular",
-  "run_at_et": "2026-12-06T21:01-05:00",
+  "run_at_et": "2026-12-08T03:31-05:00",
   "user": "0xAshar",
-  "alert": false,
-  "red": false,
-  "changed": false,
-  "signature": [],
-  "alerts": [],
+  "alert": true,
+  "red": true,
+  "changed": true,
+  "signature": [
+    "RB:7021:RED"
+  ],
+  "alerts": [
+    {
+      "slot": "RB",
+      "player_id": "7021",
+      "player": "Rico Dowdle (RB, PIT)",
+      "level": "RED",
+      "reason": "Out \u2014 Concussion",
+      "alternatives": [
+        {
+          "player": "Derrick Henry (RB, BAL)",
+          "pts": 13.6,
+          "flag": ""
+        },
+        {
+          "player": "Braelon Allen (RB, NYJ)",
+          "pts": 7.6,
+          "flag": ""
+        }
+      ]
+    }
+  ],
   "bye_teams": [
-    "BAL",
-    "IND",
-    "LV",
-    "NYJ"
+    "ARI",
+    "DAL"
   ]
 }
