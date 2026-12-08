@@ -1,6 +1,6 @@
 # Lineup guard — 0xAshar — 2026 week 14
 
-Run Tue 2026-12-08 03:31 AM ET · season_type=regular · byes this week: ARI, DAL
+Run Tue 2026-12-08 06:11 AM ET · season_type=regular · byes this week: ARI, DAL
 
 ## Starters
 
@@ -10,7 +10,7 @@ Run Tue 2026-12-08 03:31 AM ET · season_type=regular · byes this week: ARI, DA
 | RB | Devin Singletary (RB, NYG) | 2.4 | SEA | 🟢  |
 | RB | Rico Dowdle (RB, PIT) | 7.3 | JAX | 🔴 Out — Concussion |
 | WR | Jaxon Smith-Njigba (WR, SEA) | 20.2 | NYG | 🟢  |
-| WR | Tetairoa McMillan (WR, CAR) | 12.6 | NO | 🟢  |
+| WR | Tetairoa McMillan (WR, CAR) | 12.7 | NO | 🟢  |
 | TE | T.J. Hockenson (TE, MIN) | 8.9 | NE | 🟢  |
 | FLEX | DJ Moore (WR, BUF) | 10.6 | GB | 🟢  |
 | FLEX | Josh Downs (WR, KC) | 7.3 | CIN | 🟢  |
@@ -30,7 +30,7 @@ Run Tue 2026-12-08 03:31 AM ET · season_type=regular · byes this week: ARI, DA
 | Kirk Cousins (QB, MIN) | 17.4 | 🟢  |
 | Derrick Henry (RB, BAL) | 13.6 | 🟢  |
 | Bhayshul Tuten (RB, JAX) (IR slot) | 12.2 | 🔴 Out — Ankle |
-| Harold Fannin Jr. (TE, CLE) | 8.6 | 🟢  |
+| Harold Fannin Jr. (TE, CLE) | 8.9 | 🟢  |
 | Braelon Allen (RB, NYJ) | 7.6 | 🟢  |
 | CIN DEF (DEF, CIN) | 5.6 | 🟢  |
 | Alec Pierce (WR, IND) (IR slot) | 0.0 | 🔴 IR — Heel |
@@ -39,6 +39,6 @@ Run Tue 2026-12-08 03:31 AM ET · season_type=regular · byes this week: ARI, DA
 
 - RB: Derrick Henry (RB, BAL) (13.6) over Devin Singletary (RB, NYG) (2.4) — +11.2
 - FLEX: Derrick Henry (RB, BAL) (13.6) over Josh Downs (WR, KC) (7.3) — +6.3
-- RB: Derrick Henry (RB, BAL) (13.6) over Rico Dowdle (RB, PIT) (7.3) — +6.3
+- RB: Derrick Henry (RB, BAL) (13.6) over Rico Dowdle (RB, PIT) (7.3) — +6.2
 - FLEX: Derrick Henry (RB, BAL) (13.6) over DJ Moore (WR, BUF) (10.6) — +3.0
 
