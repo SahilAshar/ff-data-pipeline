@@ -99,7 +99,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
-      "waiver_position": 8,
+      "waiver_position": 7,
       "wins": 8
     },
     "starters": [
@@ -128,7 +128,6 @@
     "player_map": null,
     "players": [
       "11566",
-      "11603",
       "12514",
       "13346",
       "1945",
@@ -138,6 +137,7 @@
       "5846",
       "6806",
       "7588",
+      "7600",
       "8138",
       "8144",
       "8148",
@@ -159,7 +159,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
-      "waiver_position": 7,
+      "waiver_position": 10,
       "wins": 7
     },
     "starters": [
@@ -168,7 +168,7 @@
       "8138",
       "8148",
       "8144",
-      "11603",
+      "7600",
       "12514",
       "13346",
       "1945",
@@ -226,7 +226,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
-      "waiver_position": 9,
+      "waiver_position": 8,
       "wins": 7
     },
     "starters": [
@@ -341,12 +341,12 @@
       "12519",
       "13294",
       "2449",
-      "4993",
       "6790",
       "7523",
       "8112",
       "8155",
       "9221",
+      "9482",
       "9487",
       "9997",
       "DET"
@@ -373,7 +373,7 @@
       "6790",
       "8112",
       "9997",
-      "4993",
+      "9482",
       "9487",
       "12519",
       "12185",
@@ -541,7 +541,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
-      "waiver_position": 10,
+      "waiver_position": 9,
       "wins": 9
     },
     "starters": [
