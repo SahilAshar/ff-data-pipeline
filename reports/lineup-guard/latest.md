@@ -1,6 +1,6 @@
 # Lineup guard — 0xAshar — 2026 week 14
 
-Run Mon 2026-12-14 03:40 AM ET · season_type=regular · byes this week: ARI, DAL
+Run Mon 2026-12-14 04:06 AM ET · season_type=regular · byes this week: ARI, DAL
 
 ## Starters
 
