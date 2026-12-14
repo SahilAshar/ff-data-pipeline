@@ -1,6 +1,6 @@
 # Lineup guard — 0xAshar — 2026 week 14
 
-Run Mon 2026-12-14 12:29 AM ET · season_type=regular · byes this week: ARI, DAL
+Run Mon 2026-12-14 12:52 AM ET · season_type=regular · byes this week: ARI, DAL
 
 ## Starters
 
@@ -26,7 +26,7 @@ Run Mon 2026-12-14 12:29 AM ET · season_type=regular · byes this week: ARI, DA
 | Kirk Cousins (QB, MIN) | 17.5 | 🟢  |
 | Bhayshul Tuten (RB, JAX) | 9.8 | 🟡 Questionable — Ankle |
 | Harold Fannin Jr. (TE, CLE) | 8.4 | 🟢  |
-| Rico Dowdle (RB, PIT) | 6.9 | 🟡 Questionable — Concussion |
+| Rico Dowdle (RB, PIT) | 7.0 | 🟡 Questionable — Concussion |
 | CIN DEF (DEF, CIN) | 5.7 | 🟢  |
 
 ## Projection swaps (info only, ≥ 2.0 pt edge)
