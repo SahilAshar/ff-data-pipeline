@@ -1,16 +1,13 @@
 {
   "season": "2026",
-  "week": 14,
+  "week": 15,
   "season_type": "regular",
-  "run_at_et": "2026-12-14T04:06-05:00",
+  "run_at_et": "2026-12-15T12:00-05:00",
   "user": "0xAshar",
   "alert": false,
   "red": false,
-  "changed": false,
+  "changed": true,
   "signature": [],
   "alerts": [],
-  "bye_teams": [
-    "ARI",
-    "DAL"
-  ]
+  "bye_teams": []
 }
