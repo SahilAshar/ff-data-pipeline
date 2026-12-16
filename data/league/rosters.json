@@ -11,18 +11,18 @@
     "player_map": null,
     "players": [
       "11576",
-      "1166",
+      "12472",
       "12490",
       "12506",
       "12526",
-      "2020",
       "3198",
       "4983",
       "4984",
       "5844",
-      "7021",
+      "7839",
       "9488",
       "9500",
+      "9506",
       "CIN",
       "MIN"
     ],
@@ -39,7 +39,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
-      "waiver_position": 3,
+      "waiver_position": 10,
       "wins": 9
     },
     "starters": [
@@ -51,7 +51,7 @@
       "5844",
       "4983",
       "9500",
-      "2020",
+      "0",
       "MIN"
     ],
     "taxi": null
@@ -71,6 +71,7 @@
       "11786",
       "12518",
       "12527",
+      "12718",
       "13279",
       "1466",
       "3163",
@@ -80,7 +81,6 @@
       "7543",
       "8132",
       "8137",
-      "9756",
       "NYG",
       "TB"
     ],
@@ -99,7 +99,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
-      "waiver_position": 7,
+      "waiver_position": 8,
       "wins": 9
     },
     "starters": [
@@ -133,6 +133,7 @@
       "1945",
       "4034",
       "4046",
+      "4147",
       "4454",
       "5846",
       "6806",
@@ -144,7 +145,6 @@
       "KC"
     ],
     "reserve": [
-      "13346",
       "4454"
     ],
     "roster_id": 3,
@@ -159,11 +159,11 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
-      "waiver_position": 10,
+      "waiver_position": 6,
       "wins": 7
     },
     "starters": [
-      "4046",
+      "11566",
       "4034",
       "8138",
       "8148",
@@ -214,9 +214,7 @@
       "SEA",
       "SF"
     ],
-    "reserve": [
-      "2505"
-    ],
+    "reserve": null,
     "roster_id": 4,
     "settings": {
       "fpts": 1912,
@@ -229,7 +227,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
-      "waiver_position": 8,
+      "waiver_position": 5,
       "wins": 8
     },
     "starters": [
@@ -238,10 +236,10 @@
       "7594",
       "6801",
       "8146",
-      "0",
+      "8130",
       "12507",
       "13345",
-      "6083",
+      "11533",
       "SEA"
     ],
     "taxi": null
@@ -284,7 +282,7 @@
       "13337",
       "1479",
       "5872",
-      "6803",
+      "5995",
       "7042",
       "7526",
       "7564",
@@ -293,8 +291,8 @@
       "DEN"
     ],
     "reserve": [
-      "11655",
-      "8205"
+      "10219",
+      "11729"
     ],
     "roster_id": 5,
     "settings": {
@@ -308,13 +306,13 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
-      "waiver_position": 6,
+      "waiver_position": 7,
       "wins": 5
     },
     "starters": [
       "9758",
       "12534",
-      "11729",
+      "8205",
       "10229",
       "7564",
       "11604",
@@ -370,11 +368,11 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
-      "waiver_position": 5,
+      "waiver_position": 4,
       "wins": 7
     },
     "starters": [
-      "12522",
+      "7523",
       "9221",
       "6790",
       "8112",
@@ -428,7 +426,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
-      "waiver_position": 4,
+      "waiver_position": 3,
       "wins": 7
     },
     "starters": [
@@ -532,7 +530,7 @@
       "8150",
       "8408",
       "9224",
-      "CLE"
+      "WAS"
     ],
     "reserve": null,
     "roster_id": 9,
@@ -552,7 +550,7 @@
     },
     "starters": [
       "11560",
-      "11584",
+      "8408",
       "7611",
       "7547",
       "2216",
@@ -560,7 +558,7 @@
       "9224",
       "8150",
       "3451",
-      "CLE"
+      "WAS"
     ],
     "taxi": null
   },
