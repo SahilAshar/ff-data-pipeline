@@ -1,18 +1,18 @@
 # Lineup guard — 0xAshar — 2026 week 15
 
-Run Thu 2026-12-17 09:38 PM ET · season_type=regular · byes this week: none/unknown
+Run Fri 2026-12-18 12:46 AM ET · season_type=regular · byes this week: none/unknown
 
 ## Starters
 
 | Slot | Starter | Proj | Opp | Status |
 |---|---|--:|---|---|
 | QB | Josh Allen (QB, BUF) | 23.3 | CHI | 🟢  |
-| RB | Derrick Henry (RB, BAL) | 12.5 | PIT | 🟢  |
+| RB | Derrick Henry (RB, BAL) | 12.6 | PIT | 🟢  |
 | RB | Braelon Allen (RB, NYJ) | 8.7 | ARI | 🟢  |
 | WR | Jaxon Smith-Njigba (WR, SEA) | 21.4 | PHI | 🟢  |
 | WR | Tetairoa McMillan (WR, CAR) | 13.8 | CIN | 🟢  |
 | TE | T.J. Hockenson (TE, MIN) | 9.3 | DET | 🟡 Questionable — Illness |
-| FLEX | DJ Moore (WR, BUF) | 12.1 | CHI | 🟢  |
+| FLEX | DJ Moore (WR, BUF) | 12.2 | CHI | 🟢  |
 | FLEX | Josh Downs (WR, KC) | 6.6 | NE | 🟢  |
 | K | (empty) | 0.0 | — | 🔴 empty slot |
 | DEF | MIN DEF (DEF, MIN) | 7.9 | DET | 🟢  |
