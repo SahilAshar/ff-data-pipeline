@@ -2,12 +2,44 @@
   "season": "2026",
   "week": 15,
   "season_type": "regular",
-  "run_at_et": "2026-12-15T14:47-05:00",
+  "run_at_et": "2026-12-17T21:38-05:00",
   "user": "0xAshar",
-  "alert": false,
-  "red": false,
-  "changed": false,
-  "signature": [],
-  "alerts": [],
+  "alert": true,
+  "red": true,
+  "changed": true,
+  "signature": [
+    "K:0:RED",
+    "TE:5844:YELLOW"
+  ],
+  "alerts": [
+    {
+      "slot": "TE",
+      "player_id": "5844",
+      "player": "T.J. Hockenson (TE, MIN)",
+      "level": "YELLOW",
+      "reason": "Questionable \u2014 Illness",
+      "alternatives": [
+        {
+          "player": "Harold Fannin Jr. (TE, CLE)",
+          "pts": 8.8,
+          "flag": "Questionable \u2014 Groin"
+        }
+      ]
+    },
+    {
+      "slot": "K",
+      "player_id": "0",
+      "player": "(empty)",
+      "level": "RED",
+      "reason": "empty slot",
+      "alternatives": [
+        {
+          "player": "Evan McPherson (K, CIN)",
+          "pts": 9.1,
+          "flag": ""
+        }
+      ]
+    }
+  ],
   "bye_teams": []
 }
