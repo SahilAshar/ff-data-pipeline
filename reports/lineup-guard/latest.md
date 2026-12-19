@@ -1,42 +1,34 @@
 # Lineup guard — 0xAshar — 2026 week 15
 
-Run Fri 2026-12-18 12:46 AM ET · season_type=regular · byes this week: none/unknown
+Run Sat 2026-12-19 05:53 PM ET · season_type=regular · byes this week: none/unknown
 
 ## Starters
 
 | Slot | Starter | Proj | Opp | Status |
 |---|---|--:|---|---|
-| QB | Josh Allen (QB, BUF) | 23.3 | CHI | 🟢  |
-| RB | Derrick Henry (RB, BAL) | 12.6 | PIT | 🟢  |
-| RB | Braelon Allen (RB, NYJ) | 8.7 | ARI | 🟢  |
-| WR | Jaxon Smith-Njigba (WR, SEA) | 21.4 | PHI | 🟢  |
+| QB | Josh Allen (QB, BUF) | 23.9 | CHI | 🟢  |
+| RB | Derrick Henry (RB, BAL) | 12.7 | PIT | 🟢  |
+| RB | Sean Tucker (RB, TB) | 13.1 | NO | 🟢  |
+| WR | Jaxon Smith-Njigba (WR, SEA) | 20.8 | PHI | 🟢  |
 | WR | Tetairoa McMillan (WR, CAR) | 13.8 | CIN | 🟢  |
 | TE | T.J. Hockenson (TE, MIN) | 9.3 | DET | 🟡 Questionable — Illness |
-| FLEX | DJ Moore (WR, BUF) | 12.2 | CHI | 🟢  |
-| FLEX | Josh Downs (WR, KC) | 6.6 | NE | 🟢  |
-| K | (empty) | 0.0 | — | 🔴 empty slot |
+| FLEX | DJ Moore (WR, BUF) | 12.1 | CHI | 🟢  |
+| FLEX | Bhayshul Tuten (RB, JAX) | 12.7 | HOU | 🟢  |
+| K | Evan McPherson (K, CIN) | 9.0 | CAR | 🟢  |
 | DEF | MIN DEF (DEF, MIN) | 7.9 | DET | 🟢  |
 
 ## ⚠️ Action needed
 
 - **TE: T.J. Hockenson (TE, MIN)** — Questionable — Illness
-    - swap in Harold Fannin Jr. (TE, CLE) — proj 8.8 (Questionable — Groin)
-- **K: (empty)** — empty slot
-    - swap in Evan McPherson (K, CIN) — proj 9.1
+    - swap in Harold Fannin Jr. (TE, CLE) — proj 8.8
 
 ## Bench
 
 | Player | Proj | Status |
 |---|--:|---|
-| Sean Tucker (RB, TB) | 12.3 | 🟢  |
-| Bhayshul Tuten (RB, JAX) | 11.7 | 🟡 Questionable — Ankle |
-| Evan McPherson (K, CIN) | 9.1 | 🟢  |
-| Harold Fannin Jr. (TE, CLE) | 8.8 | 🟡 Questionable — Groin |
+| Braelon Allen (RB, NYJ) | 10.2 | 🟢  |
+| Raheim Sanders (RB, CLE) | 10.0 | 🟢  |
+| Harold Fannin Jr. (TE, CLE) | 8.8 | 🟢  |
+| Josh Downs (WR, KC) | 7.5 | 🟢  |
 | CIN DEF (DEF, CIN) | 6.1 | 🟢  |
-| Raheim Sanders (RB, CLE) | 3.9 | 🟢  |
-
-## Projection swaps (info only, ≥ 2.0 pt edge)
-
-- FLEX: Sean Tucker (RB, TB) (12.3) over Josh Downs (WR, KC) (6.6) — +5.7
-- RB: Sean Tucker (RB, TB) (12.3) over Braelon Allen (RB, NYJ) (8.7) — +3.5
 

@@ -2,13 +2,12 @@
   "season": "2026",
   "week": 15,
   "season_type": "regular",
-  "run_at_et": "2026-12-18T00:46-05:00",
+  "run_at_et": "2026-12-19T17:53-05:00",
   "user": "0xAshar",
   "alert": true,
-  "red": true,
-  "changed": false,
+  "red": false,
+  "changed": true,
   "signature": [
-    "K:0:RED",
     "TE:5844:YELLOW"
   ],
   "alerts": [
@@ -22,20 +21,6 @@
         {
           "player": "Harold Fannin Jr. (TE, CLE)",
           "pts": 8.8,
-          "flag": "Questionable \u2014 Groin"
-        }
-      ]
-    },
-    {
-      "slot": "K",
-      "player_id": "0",
-      "player": "(empty)",
-      "level": "RED",
-      "reason": "empty slot",
-      "alternatives": [
-        {
-          "player": "Evan McPherson (K, CIN)",
-          "pts": 9.1,
           "flag": ""
         }
       ]
