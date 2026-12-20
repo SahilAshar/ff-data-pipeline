@@ -1,6 +1,6 @@
 # Lineup guard — 0xAshar — 2026 week 15
 
-Run Sun 2026-12-20 03:13 PM ET · season_type=regular · byes this week: none/unknown
+Run Sun 2026-12-20 05:39 PM ET · season_type=regular · byes this week: none/unknown
 
 ## Starters
 
@@ -11,11 +11,11 @@ Run Sun 2026-12-20 03:13 PM ET · season_type=regular · byes this week: none/un
 | RB | Sean Tucker (RB, TB) | 13.0 | NO | 🟢  |
 | WR | Jaxon Smith-Njigba (WR, SEA) | 20.8 | PHI | 🟢  |
 | WR | Tetairoa McMillan (WR, CAR) | 13.8 | CIN | 🟢  |
-| TE | T.J. Hockenson (TE, MIN) | 9.3 | DET | 🟡 Questionable — Illness |
+| TE | T.J. Hockenson (TE, MIN) | 9.4 | DET | 🟡 Questionable — Illness |
 | FLEX | DJ Moore (WR, BUF) | 12.0 | CHI | 🟢  |
 | FLEX | Bhayshul Tuten (RB, JAX) | 12.8 | HOU | 🟢  |
 | K | Evan McPherson (K, CIN) | 9.0 | CAR | 🟢  |
-| DEF | MIN DEF (DEF, MIN) | 6.9 | DET | 🟢  |
+| DEF | MIN DEF (DEF, MIN) | 7.0 | DET | 🟢  |
 
 ## ⚠️ Action needed
 
