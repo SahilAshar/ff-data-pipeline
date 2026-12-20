@@ -91,3 +91,4 @@
 {"run_id": "20261215T152044Z", "season": "2026", "week": 14, "season_type": "regular", "started_at": "2026-12-15T15:20:44.119613+00:00", "ok": 6, "written": 5, "failed": 4, "failed_sources": ["fantasypros_ecr_flex", "fantasypros_ecr_qb", "fantasypros_ecr_k", "fantasypros_ecr_dst"]}
 {"run_id": "20261216T071920Z", "season": "2026", "week": 14, "season_type": "regular", "started_at": "2026-12-16T07:19:20.681120+00:00", "ok": 6, "written": 6, "failed": 4, "failed_sources": ["fantasypros_ecr_flex", "fantasypros_ecr_qb", "fantasypros_ecr_k", "fantasypros_ecr_dst"]}
 {"run_id": "20261218T002637Z", "season": "2026", "week": 15, "season_type": "regular", "started_at": "2026-12-18T00:26:37.271999+00:00", "ok": 10, "written": 10, "failed": 0, "failed_sources": []}
+{"run_id": "20261220T004245Z", "season": "2026", "week": 15, "season_type": "regular", "started_at": "2026-12-20T00:42:45.116484+00:00", "ok": 10, "written": 10, "failed": 0, "failed_sources": []}
