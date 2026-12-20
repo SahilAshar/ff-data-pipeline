@@ -2,11 +2,11 @@
   "season": "2026",
   "week": 15,
   "season_type": "regular",
-  "run_at_et": "2026-12-19T17:53-05:00",
+  "run_at_et": "2026-12-20T14:08-05:00",
   "user": "0xAshar",
   "alert": true,
   "red": false,
-  "changed": true,
+  "changed": false,
   "signature": [
     "TE:5844:YELLOW"
   ],
@@ -20,7 +20,7 @@
       "alternatives": [
         {
           "player": "Harold Fannin Jr. (TE, CLE)",
-          "pts": 8.8,
+          "pts": 8.7,
           "flag": ""
         }
       ]
