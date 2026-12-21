@@ -110,9 +110,9 @@
   },
   "season": "2026",
   "season_type": "regular",
-  "shard": 279,
   "sport": "nfl",
   "last_message_id": "1440190528007204864",
+  "shard": 279,
   "last_author_avatar": null,
   "last_author_display_name": "sys",
   "last_author_id": "166666666666666666",
@@ -124,6 +124,9 @@
   "last_read_id": null,
   "draft_id": "1384188162015760384",
   "previous_league_id": "1257088752904310784",
+  "bracket_id": 1438821723037241344,
+  "bracket_overrides_id": null,
+  "group_id": null,
   "roster_positions": [
     "QB",
     "RB",
@@ -141,9 +144,6 @@
     "BN",
     "BN"
   ],
-  "bracket_id": 1438821723037241344,
-  "bracket_overrides_id": null,
-  "group_id": null,
   "loser_bracket_id": 1438821723045629952,
   "loser_bracket_overrides_id": null,
   "total_rosters": 10
