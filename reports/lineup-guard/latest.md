@@ -1,21 +1,21 @@
-# Lineup guard — 0xAshar — 2026 week 15
+# Lineup guard — 0xAshar — 2026 week 16
 
-Run Mon 2026-12-21 11:07 PM ET · season_type=regular · byes this week: none/unknown
+Run Tue 2026-12-22 01:58 AM ET · season_type=regular · byes this week: none/unknown
 
 ## Starters
 
 | Slot | Starter | Proj | Opp | Status |
 |---|---|--:|---|---|
-| QB | Josh Allen (QB, BUF) | 23.7 | CHI | 🟢  |
-| RB | Derrick Henry (RB, BAL) | 12.6 | PIT | 🟢  |
-| RB | Sean Tucker (RB, TB) | 13.0 | NO | 🟢  |
-| WR | Jaxon Smith-Njigba (WR, SEA) | 20.8 | PHI | 🟢  |
-| WR | Tetairoa McMillan (WR, CAR) | 13.8 | CIN | 🟢  |
-| TE | T.J. Hockenson (TE, MIN) | 9.5 | DET | 🟢  |
-| FLEX | DJ Moore (WR, BUF) | 12.0 | CHI | 🟢  |
-| FLEX | Bhayshul Tuten (RB, JAX) | 12.8 | HOU | 🟢  |
-| K | Evan McPherson (K, CIN) | 9.0 | CAR | 🟢  |
-| DEF | MIN DEF (DEF, MIN) | 7.0 | DET | 🟢  |
+| QB | Josh Allen (QB, BUF) | 22.8 | DEN | 🟢  |
+| RB | Derrick Henry (RB, BAL) | 15.1 | CLE | 🟢  |
+| RB | Sean Tucker (RB, TB) | 7.0 | ATL | 🟢  |
+| WR | Jaxon Smith-Njigba (WR, SEA) | 19.6 | LAR | 🟢  |
+| WR | Tetairoa McMillan (WR, CAR) | 12.4 | PIT | 🟢  |
+| TE | T.J. Hockenson (TE, MIN) | 9.2 | WAS | 🟢  |
+| FLEX | DJ Moore (WR, BUF) | 11.4 | DEN | 🟢  |
+| FLEX | Bhayshul Tuten (RB, JAX) | 15.0 | DAL | 🟢  |
+| K | Evan McPherson (K, CIN) | 10.6 | IND | 🟢  |
+| DEF | MIN DEF (DEF, MIN) | 8.6 | WAS | 🟢  |
 
 ## ✅ All starters available
 
@@ -23,9 +23,9 @@ Run Mon 2026-12-21 11:07 PM ET · season_type=regular · byes this week: none/un
 
 | Player | Proj | Status |
 |---|--:|---|
-| Braelon Allen (RB, NYJ) | 10.2 | 🟢  |
-| Raheim Sanders (RB, CLE) | 9.9 | 🟢  |
-| Harold Fannin Jr. (TE, CLE) | 8.7 | 🟢  |
-| Josh Downs (WR, KC) | 7.1 | 🟢  |
-| CIN DEF (DEF, CIN) | 6.1 | 🟢  |
+| Harold Fannin Jr. (TE, CLE) | 9.3 | 🟢  |
+| Braelon Allen (RB, NYJ) | 8.8 | 🟢  |
+| Josh Downs (WR, KC) | 8.0 | 🟢  |
+| CIN DEF (DEF, CIN) | 7.0 | 🟢  |
+| Raheim Sanders (RB, CLE) | 5.4 | 🟢  |
 
