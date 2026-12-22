@@ -2,29 +2,12 @@
   "season": "2026",
   "week": 15,
   "season_type": "regular",
-  "run_at_et": "2026-12-20T18:47-05:00",
+  "run_at_et": "2026-12-21T23:07-05:00",
   "user": "0xAshar",
-  "alert": true,
+  "alert": false,
   "red": false,
-  "changed": false,
-  "signature": [
-    "TE:5844:YELLOW"
-  ],
-  "alerts": [
-    {
-      "slot": "TE",
-      "player_id": "5844",
-      "player": "T.J. Hockenson (TE, MIN)",
-      "level": "YELLOW",
-      "reason": "Questionable \u2014 Illness",
-      "alternatives": [
-        {
-          "player": "Harold Fannin Jr. (TE, CLE)",
-          "pts": 8.7,
-          "flag": ""
-        }
-      ]
-    }
-  ],
+  "changed": true,
+  "signature": [],
+  "alerts": [],
   "bye_teams": []
 }

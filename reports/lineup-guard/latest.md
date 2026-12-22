@@ -1,6 +1,6 @@
 # Lineup guard — 0xAshar — 2026 week 15
 
-Run Sun 2026-12-20 06:47 PM ET · season_type=regular · byes this week: none/unknown
+Run Mon 2026-12-21 11:07 PM ET · season_type=regular · byes this week: none/unknown
 
 ## Starters
 
@@ -11,16 +11,13 @@ Run Sun 2026-12-20 06:47 PM ET · season_type=regular · byes this week: none/un
 | RB | Sean Tucker (RB, TB) | 13.0 | NO | 🟢  |
 | WR | Jaxon Smith-Njigba (WR, SEA) | 20.8 | PHI | 🟢  |
 | WR | Tetairoa McMillan (WR, CAR) | 13.8 | CIN | 🟢  |
-| TE | T.J. Hockenson (TE, MIN) | 9.4 | DET | 🟡 Questionable — Illness |
+| TE | T.J. Hockenson (TE, MIN) | 9.5 | DET | 🟢  |
 | FLEX | DJ Moore (WR, BUF) | 12.0 | CHI | 🟢  |
 | FLEX | Bhayshul Tuten (RB, JAX) | 12.8 | HOU | 🟢  |
 | K | Evan McPherson (K, CIN) | 9.0 | CAR | 🟢  |
 | DEF | MIN DEF (DEF, MIN) | 7.0 | DET | 🟢  |
 
-## ⚠️ Action needed
-
-- **TE: T.J. Hockenson (TE, MIN)** — Questionable — Illness
-    - swap in Harold Fannin Jr. (TE, CLE) — proj 8.7
+## ✅ All starters available
 
 ## Bench
 
@@ -29,6 +26,6 @@ Run Sun 2026-12-20 06:47 PM ET · season_type=regular · byes this week: none/un
 | Braelon Allen (RB, NYJ) | 10.2 | 🟢  |
 | Raheim Sanders (RB, CLE) | 9.9 | 🟢  |
 | Harold Fannin Jr. (TE, CLE) | 8.7 | 🟢  |
-| Josh Downs (WR, KC) | 7.5 | 🟢  |
+| Josh Downs (WR, KC) | 7.1 | 🟢  |
 | CIN DEF (DEF, CIN) | 6.1 | 🟢  |
 
