@@ -2,12 +2,39 @@
   "season": "2026",
   "week": 16,
   "season_type": "regular",
-  "run_at_et": "2026-12-22T01:58-05:00",
+  "run_at_et": "2026-12-24T22:19-05:00",
   "user": "0xAshar",
-  "alert": false,
+  "alert": true,
   "red": false,
   "changed": true,
-  "signature": [],
-  "alerts": [],
+  "signature": [
+    "FLEX:12490:YELLOW"
+  ],
+  "alerts": [
+    {
+      "slot": "FLEX",
+      "player_id": "12490",
+      "player": "Bhayshul Tuten (RB, JAX)",
+      "level": "YELLOW",
+      "reason": "Questionable \u2014 Ankle",
+      "alternatives": [
+        {
+          "player": "Braelon Allen (RB, NYJ)",
+          "pts": 10.3,
+          "flag": ""
+        },
+        {
+          "player": "T.J. Hockenson (TE, MIN)",
+          "pts": 9.5,
+          "flag": ""
+        },
+        {
+          "player": "Josh Downs (WR, KC)",
+          "pts": 7.9,
+          "flag": ""
+        }
+      ]
+    }
+  ],
   "bye_teams": []
 }
