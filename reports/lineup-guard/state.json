@@ -2,21 +2,21 @@
   "season": "2026",
   "week": 16,
   "season_type": "regular",
-  "run_at_et": "2026-12-25T01:47-05:00",
+  "run_at_et": "2026-12-26T18:29-05:00",
   "user": "0xAshar",
   "alert": true,
   "red": false,
-  "changed": false,
+  "changed": true,
   "signature": [
-    "FLEX:12490:YELLOW"
+    "FLEX:4983:YELLOW"
   ],
   "alerts": [
     {
       "slot": "FLEX",
-      "player_id": "12490",
-      "player": "Bhayshul Tuten (RB, JAX)",
+      "player_id": "4983",
+      "player": "DJ Moore (WR, BUF)",
       "level": "YELLOW",
-      "reason": "Questionable \u2014 Ankle",
+      "reason": "Questionable \u2014 Knee",
       "alternatives": [
         {
           "player": "Braelon Allen (RB, NYJ)",
