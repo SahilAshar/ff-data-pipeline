@@ -1,6 +1,6 @@
 # Lineup guard — 0xAshar — 2026 week 16
 
-Run Sun 2026-12-27 03:30 PM ET · season_type=regular · byes this week: none/unknown
+Run Sun 2026-12-27 03:52 PM ET · season_type=regular · byes this week: none/unknown
 
 ## Starters
 
@@ -22,7 +22,7 @@ Run Sun 2026-12-27 03:30 PM ET · season_type=regular · byes this week: none/un
 - **FLEX: DJ Moore (WR, BUF)** — Questionable — Knee
     - swap in Braelon Allen (RB, NYJ) — proj 10.3
     - swap in T.J. Hockenson (TE, MIN) — proj 9.4
-    - swap in Josh Downs (WR, KC) — proj 8.0
+    - swap in Josh Downs (WR, KC) — proj 8.1
 
 ## Bench
 
@@ -30,7 +30,7 @@ Run Sun 2026-12-27 03:30 PM ET · season_type=regular · byes this week: none/un
 |---|--:|---|
 | Braelon Allen (RB, NYJ) | 10.3 | 🟢  |
 | T.J. Hockenson (TE, MIN) | 9.4 | 🟢  |
-| Josh Downs (WR, KC) | 8.0 | 🟢  |
+| Josh Downs (WR, KC) | 8.1 | 🟢  |
 | CIN DEF (DEF, CIN) | 7.0 | 🟢  |
 | Raheim Sanders (RB, CLE) | 5.7 | 🟢  |
 

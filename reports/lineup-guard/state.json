@@ -2,7 +2,7 @@
   "season": "2026",
   "week": 16,
   "season_type": "regular",
-  "run_at_et": "2026-12-27T15:30-05:00",
+  "run_at_et": "2026-12-27T15:52-05:00",
   "user": "0xAshar",
   "alert": true,
   "red": false,
@@ -30,7 +30,7 @@
         },
         {
           "player": "Josh Downs (WR, KC)",
-          "pts": 8.0,
+          "pts": 8.1,
           "flag": ""
         }
       ]
