@@ -1,6 +1,6 @@
 # Lineup guard — 0xAshar — 2026 week 16
 
-Run Sun 2026-12-27 03:52 PM ET · season_type=regular · byes this week: none/unknown
+Run Sun 2026-12-27 06:07 PM ET · season_type=regular · byes this week: none/unknown
 
 ## Starters
 
