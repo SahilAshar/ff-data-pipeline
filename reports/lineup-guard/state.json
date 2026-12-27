@@ -2,11 +2,11 @@
   "season": "2026",
   "week": 16,
   "season_type": "regular",
-  "run_at_et": "2026-12-26T18:29-05:00",
+  "run_at_et": "2026-12-27T14:29-05:00",
   "user": "0xAshar",
   "alert": true,
   "red": false,
-  "changed": true,
+  "changed": false,
   "signature": [
     "FLEX:4983:YELLOW"
   ],
@@ -25,7 +25,7 @@
         },
         {
           "player": "T.J. Hockenson (TE, MIN)",
-          "pts": 9.5,
+          "pts": 9.4,
           "flag": ""
         },
         {
