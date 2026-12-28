@@ -6,7 +6,13 @@
     "keeper_deadline": "0",
     "latest_cloned_to": "1403634681752150016",
     "latest_league_winner_roster_id": "8",
-    "num_clones": "1"
+    "num_clones": "1",
+    "trophy_loser": "loser4",
+    "trophy_loser_background": "poop",
+    "trophy_loser_banner_text": "LOWER BRACKET",
+    "trophy_winner": "winner3",
+    "trophy_winner_background": "sparkle",
+    "trophy_winner_banner_text": "2026 GOAT"
   },
   "settings": {
     "best_ball": 0,
@@ -110,8 +116,8 @@
   },
   "season": "2026",
   "season_type": "regular",
-  "sport": "nfl",
   "shard": 279,
+  "sport": "nfl",
   "last_message_id": "1442766543392878592",
   "last_author_avatar": null,
   "last_author_display_name": "sys",
@@ -124,11 +130,6 @@
   "draft_id": "1384188162015760384",
   "last_read_id": null,
   "previous_league_id": "1257088752904310784",
-  "bracket_id": 1438821723037241344,
-  "bracket_overrides_id": null,
-  "group_id": null,
-  "loser_bracket_id": 1438821723045629952,
-  "loser_bracket_overrides_id": null,
   "roster_positions": [
     "QB",
     "RB",
@@ -146,5 +147,10 @@
     "BN",
     "BN"
   ],
+  "bracket_id": 1438821723037241344,
+  "bracket_overrides_id": null,
+  "group_id": null,
+  "loser_bracket_id": 1438821723045629952,
+  "loser_bracket_overrides_id": null,
   "total_rosters": 10
 }
