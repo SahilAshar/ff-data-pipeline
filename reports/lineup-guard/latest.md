@@ -1,6 +1,6 @@
 # Lineup guard — 0xAshar — 2026 week 16
 
-Run Sun 2026-12-27 07:09 PM ET · season_type=regular · byes this week: none/unknown
+Run Mon 2026-12-28 11:54 PM ET · season_type=regular · byes this week: none/unknown
 
 ## Starters
 
@@ -13,7 +13,7 @@ Run Sun 2026-12-27 07:09 PM ET · season_type=regular · byes this week: none/un
 | WR | Tetairoa McMillan (WR, CAR) | 12.5 | PIT | 🟢  |
 | TE | Harold Fannin Jr. (TE, CLE) | 10.5 | BAL | 🟢  |
 | FLEX | DJ Moore (WR, BUF) | 12.0 | DEN | 🟡 Questionable — Knee |
-| FLEX | Bhayshul Tuten (RB, JAX) | 15.2 | DAL | 🟢  |
+| FLEX | Bhayshul Tuten (RB, JAX) | 15.3 | DAL | 🟢  |
 | K | Evan McPherson (K, CIN) | 10.8 | IND | 🟢  |
 | DEF | MIN DEF (DEF, MIN) | 8.6 | WAS | 🟢  |
 
