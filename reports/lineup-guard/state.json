@@ -2,11 +2,11 @@
   "season": "2026",
   "week": 17,
   "season_type": "regular",
-  "run_at_et": "2026-12-29T02:37-05:00",
+  "run_at_et": "2026-12-31T22:57-05:00",
   "user": "0xAshar",
   "alert": true,
   "red": false,
-  "changed": true,
+  "changed": false,
   "signature": [
     "FLEX:4983:YELLOW"
   ],
@@ -19,18 +19,18 @@
       "reason": "Questionable \u2014 Knee",
       "alternatives": [
         {
+          "player": "Audric Estime (RB, NO)",
+          "pts": 10.4,
+          "flag": "Questionable \u2014 Illness"
+        },
+        {
           "player": "T.J. Hockenson (TE, MIN)",
           "pts": 8.8,
           "flag": ""
         },
         {
           "player": "Braelon Allen (RB, NYJ)",
-          "pts": 8.8,
-          "flag": ""
-        },
-        {
-          "player": "Josh Downs (WR, KC)",
-          "pts": 8.3,
+          "pts": 8.7,
           "flag": ""
         }
       ]
